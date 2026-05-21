@@ -1,0 +1,40 @@
+{
+    "$schema": "http://json-schema.org/draft-06/schema#",
+    "$ref": "#/definitions/Welcome6",
+    "definitions": {
+        "Welcome6": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+				"id": {
+				         "type": "string"
+				 },
+					   
+                "firstName": {
+                    "type": "string"
+                },
+                "lastName": {
+                    "type": "string"
+                },
+                "address": {
+                    "type": "string"
+                },
+                "email": {
+                    "type": "string"
+                },
+                "mobileNumber": {
+                    "type": "integer"
+                }
+            },
+            "required": [
+				"id",
+                "address",
+                "email",
+                "firstName",
+                "lastName",
+                "mobileNumber"
+            ],
+            "title": "Welcome6"
+        }
+    }
+}
